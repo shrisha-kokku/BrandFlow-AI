@@ -8,6 +8,11 @@ The reviewer can compare the copy with the source facts and choose **Approve** o
 
 [System design](#system-design) · [Run on Windows](#run-on-windows) · [Verify manually](#verify-manually)
 
+## Demo
+
+- [Watch the video walkthrough](https://drive.google.com/file/d/1IqoM7iuMl2hXo4O7zufCQCz2bm_zKZBw/view?usp=sharing)
+- [Download the generated sample drafts](BrandFlow%20AI%20-%20Drafts.csv)
+
 ## What you need
 
 1. A [Groq API key](https://console.groq.com/keys). The app uses Groq's hosted GPT-OSS 20B.
