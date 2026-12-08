@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BrandFlow Studio</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <header class="wrap site-header">
+    <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>BrandFlow Studio</a>
+    <a class="review-link" href="#review-title">Review drafts</a>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-intro">
+        <h1 id="title">Content studio</h1>
+        <p>Draft Instagram, Email, and Ad copy for Nothing products.</p>
+      </div>
+      <div class="composer">
+        <form id="generator">
+          <label for="product">Product</label>
+          <select id="product" required disabled><option value="">Loading products…</option></select>
+          <div id="product-preview" class="product-preview" hidden></div>
+          <button class="primary" id="generate" type="submit" disabled>Generate content</button>
+        </form>
+      </div>
+    </section>
+    <p id="feedback" role="status"></p>
+    <section class="review" aria-labelledby="review-title">
+      <div class="review-heading">
+        <h2 id="review-title">Review drafts</h2>
+        <span id="draft-count" class="draft-count" hidden></span>
+      </div>
+      <div id="drafts"><p class="empty">Loading drafts…</p></div>
+    </section>
+  </main>
+  <script defer src="/assets/app.js"></script>
+</body>
+</html>
